@@ -1,0 +1,4 @@
+occupied unions 15396 with rows/quotas 16404
+constraints 6192 minimal 4644
+no set of at most 11 carriers meets all constraints; search nodes 390265
+a set of twelve carriers meets all constraints: [(0, 1), (0, 5), (1, 0), (1, 2), (2, 3), (2, 4), (3, 3), (3, 4), (4, 0), (4, 2), (5, 1), (5, 5)]

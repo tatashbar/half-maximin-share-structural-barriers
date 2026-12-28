@@ -1,0 +1,11 @@
+q 4 initial 1077 after 58 40 1196
+step 1 42 41 1907
+step 2 42 41 1907
+OK q4 exact compatible state tuples 1926 protected 1797 tau9 repair 113 N-pair exchange 16
+q 5 initial 22909 after 1447 488 41990
+step 1 620 546 36328
+step 2 442 379 1532
+step 3 403 343 1164
+step 4 396 336 1132
+step 5 396 336 1132
+OK q5 final unique low state rich3, double-core2, singleton-core3

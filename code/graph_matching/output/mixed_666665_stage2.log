@@ -1,0 +1,32 @@
+{ branch: 'short-missing', Aorbits: 10, Bshapes: 1736, group: 384 }
+{
+  short: false,
+  ai: 8,
+  tot: 20048,
+  can: 5390,
+  gone: 5386,
+  surv: 4,
+  nodes: 252599
+}
+{
+  short: false,
+  ai: 9,
+  tot: 40096,
+  can: 8039,
+  gone: 7999,
+  surv: 40,
+  nodes: 264871
+}
+{
+  FULL: true,
+  stats: [
+    {
+      short: false,
+      tot: 40096,
+      can: 8039,
+      gone: 7999,
+      surv: 40,
+      nodes: 264871
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Complete allocations 244140625
+OK 720 complete count vectors, 21 serving, weighted maximum 35, serving maximum 34
+L=35/24 and unique t=(4,5,5,5,5)/24: positive mixture forces seven tight equalities, A forces equal last four weights, B forces first=4/5 others.

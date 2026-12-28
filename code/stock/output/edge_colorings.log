@@ -1,0 +1,19 @@
+control, one quartet: pairs 6, quartets 1, colorings 4, search nodes 20
+all quartets of the profile 5111: pairs 10, quartets 5, colorings 0, search nodes 24
+all quartets of the profile 4211: pairs 14, quartets 8, colorings 0, search nodes 50
+all quartets of the profile 3311: pairs 15, quartets 9, colorings 0, search nodes 113
+all quartets of the profile 3221: pairs 19, quartets 12, colorings 0, search nodes 210
+all quartets of the profile 2222: pairs 24, quartets 16, colorings 0, search nodes 3071
+system of the text, 5111: pairs 10, quartets 5, colorings 0, search nodes 24
+system of the text, 4211: pairs 10, quartets 4, colorings 0, search nodes 24
+system of the text, 3311 and 3221: pairs 10, quartets 3, colorings 0, search nodes 24
+OK no coloring exists
+z3, 5111, at most 2 labels in a quartet: unsat
+z3, 4211, at most 2 labels in a quartet: unsat
+z3, 3311, at most 2 labels in a quartet: unsat
+z3, 3221, at most 2 labels in a quartet: unsat
+z3, 5111, at most 3 labels in a quartet: sat
+z3, 4211, at most 3 labels in a quartet: sat
+z3, 3311, at most 3 labels in a quartet: sat
+z3, 3221, at most 3 labels in a quartet: sat
+OK z3 agrees

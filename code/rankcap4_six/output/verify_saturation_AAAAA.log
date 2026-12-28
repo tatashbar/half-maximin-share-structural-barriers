@@ -1,0 +1,2 @@
+checked omitted A A Counter({'extend': 6960, 'prune': 1362, 'normalized': 1070})
+OK AAAAA Counter({'extend': 6960, 'prune': 1362, 'normalized': 1070}) seconds 4.81469925098645

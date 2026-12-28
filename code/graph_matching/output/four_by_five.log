@@ -1,0 +1,16 @@
+{ branch: 'short-missing', Aorbits: 3, Bshapes: 21, group: 48 }
+{ short: false, ai: 0, tot: 1, can: 1, gone: 0, surv: 1, nodes: 3608 }
+{ short: false, ai: 1, tot: 2, can: 2, gone: 0, surv: 2, nodes: 42879 }
+{
+  short: false,
+  ai: 2,
+  tot: 3,
+  can: 3,
+  gone: 0,
+  surv: 3,
+  nodes: 148335
+}
+{
+  FULL: true,
+  stats: [ { short: false, tot: 3, can: 3, gone: 0, surv: 3, nodes: 148335 } ]
+}

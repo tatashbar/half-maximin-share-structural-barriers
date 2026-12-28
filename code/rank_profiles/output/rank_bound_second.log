@@ -1,0 +1,3 @@
+unions 15396 with quotas 16404 constraints 6192 minimal 4644
+hitting set of size <= 11: NONE, nodes 99410
+hitting set of size <= 12: EXISTS, nodes 68646

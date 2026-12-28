@@ -1,0 +1,6 @@
+checked 4 4 Counter({'reject': 16440, 'normalized': 14832, 'extend': 1630})
+checked 4 5 Counter({'reject': 18510, 'normalized': 16902, 'extend': 1632})
+checked 4 6 Counter({'reject': 18564, 'normalized': 16956, 'extend': 1636})
+checked 5 6 Counter({'reject': 18573, 'normalized': 16965, 'extend': 1636})
+checked 6 6 Counter({'reject': 18576, 'normalized': 16968, 'extend': 1636})
+OK (4, 4, 5, 6, 6) Counter({'reject': 18576, 'normalized': 16968, 'extend': 1636}) seconds 48.057184498000424

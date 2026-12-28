@@ -1,0 +1,311 @@
+{ branch: 'short-holder', Aorbits: 24, Bshapes: 406, group: 96 }
+{
+  short: true,
+  ai: 0,
+  tot: 2668,
+  can: 184,
+  gone: 184,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 1,
+  tot: 5336,
+  can: 705,
+  gone: 705,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 2,
+  tot: 8004,
+  can: 1232,
+  gone: 1232,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 3,
+  tot: 10672,
+  can: 1306,
+  gone: 1306,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 4,
+  tot: 15143,
+  can: 1741,
+  gone: 1741,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 5,
+  tot: 19614,
+  can: 4331,
+  gone: 4331,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 6,
+  tot: 24085,
+  can: 5106,
+  gone: 5106,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 7,
+  tot: 28556,
+  can: 5881,
+  gone: 5881,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 8,
+  tot: 33027,
+  can: 6706,
+  gone: 6706,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 9,
+  tot: 37498,
+  can: 7141,
+  gone: 7141,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 10,
+  tot: 41969,
+  can: 8480,
+  gone: 8480,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 11,
+  tot: 46440,
+  can: 9972,
+  gone: 9972,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 12,
+  tot: 50911,
+  can: 11311,
+  gone: 11311,
+  surv: 0,
+  nodes: 0
+}
+{
+  short: true,
+  ai: 13,
+  tot: 56261,
+  can: 11600,
+  gone: 11595,
+  surv: 5,
+  nodes: 402
+}
+{
+  short: true,
+  ai: 14,
+  tot: 61611,
+  can: 12477,
+  gone: 12463,
+  surv: 14,
+  nodes: 1757
+}
+{
+  short: true,
+  ai: 15,
+  tot: 66961,
+  can: 12925,
+  gone: 12911,
+  surv: 14,
+  nodes: 1757
+}
+{
+  short: true,
+  ai: 16,
+  tot: 72311,
+  can: 14447,
+  gone: 14433,
+  surv: 14,
+  nodes: 1757
+}
+{
+  short: true,
+  ai: 17,
+  tot: 77661,
+  can: 17415,
+  gone: 17399,
+  surv: 16,
+  nodes: 1766
+}
+{
+  short: true,
+  ai: 18,
+  tot: 83011,
+  can: 19082,
+  gone: 19059,
+  surv: 23,
+  nodes: 1857
+}
+{
+  short: true,
+  ai: 19,
+  tot: 88361,
+  can: 21830,
+  gone: 21792,
+  surv: 38,
+  nodes: 3578
+}
+{
+  short: true,
+  ai: 20,
+  tot: 93711,
+  can: 22119,
+  gone: 22078,
+  surv: 41,
+  nodes: 3614
+}
+{
+  short: true,
+  ai: 21,
+  tot: 99061,
+  can: 22996,
+  gone: 22950,
+  surv: 46,
+  nodes: 3672
+}
+{
+  short: true,
+  ai: 22,
+  tot: 104411,
+  can: 23453,
+  gone: 23407,
+  surv: 46,
+  nodes: 3672
+}
+{
+  short: true,
+  ai: 23,
+  tot: 109761,
+  can: 24975,
+  gone: 24928,
+  surv: 47,
+  nodes: 3675
+}
+{ branch: 'short-missing', Aorbits: 10, Bshapes: 1736, group: 384 }
+{
+  short: false,
+  ai: 0,
+  tot: 10586,
+  can: 206,
+  gone: 205,
+  surv: 1,
+  nodes: 16
+}
+{
+  short: false,
+  ai: 1,
+  tot: 21172,
+  can: 1116,
+  gone: 1115,
+  surv: 1,
+  nodes: 16
+}
+{
+  short: false,
+  ai: 2,
+  tot: 38238,
+  can: 2518,
+  gone: 2513,
+  surv: 5,
+  nodes: 801
+}
+{
+  short: false,
+  ai: 3,
+  tot: 55304,
+  can: 7262,
+  gone: 7255,
+  surv: 7,
+  nodes: 812
+}
+{
+  short: false,
+  ai: 4,
+  tot: 72370,
+  can: 9841,
+  gone: 9833,
+  surv: 8,
+  nodes: 825
+}
+{
+  short: false,
+  ai: 5,
+  tot: 92418,
+  can: 10309,
+  gone: 10290,
+  surv: 19,
+  nodes: 2548
+}
+{
+  short: false,
+  ai: 6,
+  tot: 112466,
+  can: 13264,
+  gone: 13211,
+  surv: 53,
+  nodes: 20763
+}
+{
+  short: false,
+  ai: 7,
+  tot: 132514,
+  can: 14052,
+  gone: 13997,
+  surv: 55,
+  nodes: 22519
+}
+{
+  FULL: true,
+  stats: [
+    {
+      short: true,
+      tot: 109761,
+      can: 24975,
+      gone: 24928,
+      surv: 47,
+      nodes: 3675
+    },
+    {
+      short: false,
+      tot: 132514,
+      can: 14052,
+      gone: 13997,
+      surv: 55,
+      nodes: 22519
+    }
+  ]
+}

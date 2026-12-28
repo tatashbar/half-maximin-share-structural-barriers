@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Structural Barriers and Bounded-Locality Guarantees for Half-Maximin Share: Counterexample Structure, Heterogeneous Locality and Exact Geometry"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/half-maximin-share-structural-barriers"
+abstract: "We study whether every agent can receive half of her maximin share of indivisible goods under normalized monotone subadditive valuations. The answer is yes for at most four agents and, by a formal proof of the AFTD project, for five; beyond five it is open. In a known equivalent form, each of n agents has n disjoint monotone self-dual local games, and each agent must receive a winning set. For n>=5, in every failure two agents together have n+2 disjoint winning sets, in one of three patterns. In a failure with the fewest agents this surplus grows logarithmically; this bound says nothing below about 1.2 x 10^129 agents and exceeds the first result only from about 10^257. Allocations exist for any number of agents if all but two have only games with at most four relevant goods, or, given an AFTD theorem on three types of agents, if all but three do and one of them has a winning set of at most two goods. Given the five-agent theorem, computer-assisted proofs cover six to eight agents if all games have at most five relevant goods, and six agents if, for five of them, minimal winning sets have at most four goods. We restrict six-agent failures and prove existence, partly by computer, for grid and finite-field arrangements. The general question remains open. The results are not yet peer reviewed."
+keywords:
+  - "fair division"
+  - "indivisible goods"
+  - "maximin share"
+  - "subadditive valuations"
+  - "self-dual games"
+  - "rainbow packing"
+  - "inverse stability"
+  - "computer-assisted proof"

@@ -1,0 +1,10 @@
+h 1 normalized monotone selfdual 1 types {'dictator': 1}
+h 2 normalized monotone selfdual 2 types {'dictator': 2}
+h 3 normalized monotone selfdual 4 types {'dictator': 3, 'triangle': 1}
+h 4 normalized monotone selfdual 12 types {'dictator': 4, 'full3-star': 4, 'triangle': 4}
+h 5 normalized monotone selfdual 81 types {'bridge': 30, 'dictator': 5, 'full3-star': 20, 'full4-star': 5, 'majority5': 1, 'triangle': 10, 'unique-pair': 10}
+OK all 7 relevant types
+3 {'normalized': 192, 'owner_reject': 188, 'initial_possible': 4, 'extends': 4} flags 0
+4 {'normalized': 385, 'owner_reject': 385} flags 0
+5 {'normalized': 646, 'owner_reject': 646} flags 0
+OK independent near-saturation replay

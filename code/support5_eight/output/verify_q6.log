@@ -1,0 +1,24 @@
+n 8 initial 442
+step 1 1
+step 2 0
+OK 8 [308, 1, 0]
+n 9 initial 1408
+step 1 9
+step 2 0
+OK 9 [1191, 9, 0]
+n 10 initial 4154
+step 1 132
+step 2 1
+step 3 0
+OK 10 [3837, 132, 1, 0]
+n 11 initial 11428
+step 1 917
+step 2 94
+step 3 0
+OK 11 [11003, 917, 94, 0]
+n 12 initial 29747
+step 1 4343
+step 2 1159
+step 3 187
+step 4 0
+OK 12 [29194, 4343, 1159, 187, 0]

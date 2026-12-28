@@ -1,0 +1,3 @@
+COUNTS {'all': 201376, 'base': 201296, 'base_remaining': 80, 'boost_remaining': 39, 'adjacent': 1, 'marked_test': 766, 'q1_pair_equality': 10, 'marked': 360, 'q2_five_three': 128, 'boost': 41, 'q3_saturation': 30, 'q3_pair_profiles': 220, 'q4_mixed': 3, 'q3_near_saturation': 10}
+REMAINING 1 [(((6, 0, 0), (6, 0, 0), (6, 0, 0), (6, 0, 0), (6, 0, 0)), [(4, (0, 1, 2, 3), 12, 12), (4, (0, 1, 2, 4), 12, 12), (4, (0, 1, 3, 4), 12, 12), (4, (0, 2, 3, 4), 12, 12), (4, (1, 2, 3, 4), 12, 12)])]
+OK only homogeneous full-pair maximum4 unresolved

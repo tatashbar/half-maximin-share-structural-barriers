@@ -1,0 +1,8 @@
+assignments 244140625 global max 35 serving 3558680 serving max 34
+optimal missing 0: 0
+optimal missing 1: 3704
+optimal missing 2: 3716
+optimal missing 3: 324
+optimal missing 4: 0
+optimal missing 5: 0
+serving witness [0,2,3,] wins 1 [1,4,5,9,] wins 3 [6,] wins 1 [7,10,] wins 1 [8,11,] wins 1

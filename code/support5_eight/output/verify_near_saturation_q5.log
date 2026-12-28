@@ -1,0 +1,24 @@
+C orbit ((), ((0, 1), (2, 3))) D orbits 37
+C orbit ((), ((0, 1), (2, 4))) D orbits 137
+progress {'norm': 3788, 'reject': 3688, 'possible': 100, 'fresh': 10, 'branches': 815, 'old': 90} seconds 10.8
+progress {'norm': 3936, 'reject': 3736, 'possible': 200, 'fresh': 10, 'branches': 915, 'old': 190} seconds 13.37
+C orbit ((), ((0, 2), (1, 3))) D orbits 47
+progress {'norm': 5483, 'reject': 5183, 'possible': 300, 'fresh': 37, 'branches': 3833, 'old': 263} seconds 29.85
+progress {'norm': 5655, 'reject': 5255, 'possible': 400, 'fresh': 37, 'branches': 4664, 'old': 363} seconds 36.58
+progress {'norm': 5755, 'reject': 5255, 'possible': 500, 'fresh': 37, 'branches': 5664, 'old': 463} seconds 46.05
+progress {'norm': 5855, 'reject': 5255, 'possible': 600, 'fresh': 37, 'branches': 6163, 'old': 563} seconds 58.72
+progress {'norm': 5955, 'reject': 5255, 'possible': 700, 'fresh': 37, 'branches': 6290, 'old': 663} seconds 65.02
+progress {'norm': 6327, 'reject': 5527, 'possible': 800, 'fresh': 64, 'branches': 7932, 'old': 736} seconds 85.56
+C orbit ((), ((0, 2), (1, 4))) D orbits 183
+progress {'norm': 7841, 'reject': 6941, 'possible': 900, 'fresh': 124, 'branches': 10310, 'old': 776} seconds 102.74
+progress {'norm': 9115, 'reject': 8115, 'possible': 1000, 'fresh': 140, 'branches': 10588, 'old': 860} seconds 110.83
+progress {'norm': 9215, 'reject': 8115, 'possible': 1100, 'fresh': 140, 'branches': 10724, 'old': 960} seconds 115.9
+C orbit ((), ((0, 2), (4, 6))) D orbits 135
+progress {'norm': 12494, 'reject': 11294, 'possible': 1200, 'fresh': 171, 'branches': 11881, 'old': 1029} seconds 136.82
+C orbit ((0,), ((1, 2),)) D orbits 116
+C orbit ((0,), ((2, 3),)) D orbits 80
+C orbit ((0,), ((2, 4),)) D orbits 193
+C orbit ((0, 1), ()) D orbits 25
+C orbit ((0, 2), ()) D orbits 70
+progress {'norm': 19941, 'reject': 18641, 'possible': 1300, 'fresh': 224, 'branches': 15195, 'old': 1076} seconds 177.59
+OK independent full {'norm': 20171, 'reject': 18858, 'possible': 1313, 'fresh': 224, 'branches': 15234, 'old': 1089} seconds 178.21

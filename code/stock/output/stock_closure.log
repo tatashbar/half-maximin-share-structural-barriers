@@ -1,0 +1,9 @@
+step 654 Counter({'dom': 182, 'cut': 9, 'rainbow': 1})
+step 664 Counter({'rainbow': 7, 'dom': 2, 'cut': 1})
+step 666 Counter({'rainbow': 1, 'cut': 1})
+step 667 Counter({'rainbow': 1})
+step 668 Counter({'rainbow': 1})
+step 669 Counter({'rainbow': 1})
+step 670 Counter({'rainbow': 1})
+step 670 Counter()
+total zeros 670 max 19 minimal [(1, 1, 1, 1, 1, 1), (2, 2, 2, 2, 2, 0), (4, 4, 4, 4, 0, 0), (5, 5, 5, 3, 0, 0), (6, 6, 6, 2, 0, 0), (3, 3, 3, 3, 1, 0), (5, 5, 5, 1, 1, 0), (6, 5, 4, 3, 0, 0), (6, 5, 4, 1, 1, 0), (6, 5, 2, 2, 1, 0), (6, 3, 3, 2, 1, 0), (4, 4, 3, 2, 1, 0)] maxsurvive [(6, 6, 5, 2, 0, 0), (6, 6, 6, 1, 0, 0)]

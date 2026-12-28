@@ -1,0 +1,6 @@
+checked omitted A A Counter({'extend': 13589, 'normalized': 3210, 'prune': 2515})
+checked omitted A B Counter({'extend': 13589, 'normalized': 3546, 'prune': 2851})
+checked omitted A C Counter({'extend': 13897, 'normalized': 4002, 'prune': 3231})
+checked omitted B B Counter({'extend': 13897, 'normalized': 4035, 'prune': 3264})
+checked omitted B C Counter({'extend': 13897, 'normalized': 4061, 'prune': 3290})
+OK AABBC Counter({'extend': 13897, 'normalized': 4061, 'prune': 3290}) seconds 15.172092046006583

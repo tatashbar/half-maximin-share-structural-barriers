@@ -1,0 +1,4 @@
+3 {'normalized': 192, 'owner_reject': 188, 'initial_possible': 4, 'extends': 4} flags 0
+4 {'normalized': 385, 'owner_reject': 385} flags 0
+5 {'normalized': 646, 'owner_reject': 646} flags 0
+OK independent near-saturation replay

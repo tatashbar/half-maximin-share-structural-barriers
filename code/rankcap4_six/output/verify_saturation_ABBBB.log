@@ -1,0 +1,3 @@
+checked omitted A B Counter({'extend': 123, 'normalized': 122, 'prune': 89})
+checked omitted B B Counter({'normalized': 305, 'prune': 272, 'extend': 123})
+OK ABBBB Counter({'normalized': 305, 'prune': 272, 'extend': 123}) seconds 0.53557214900502

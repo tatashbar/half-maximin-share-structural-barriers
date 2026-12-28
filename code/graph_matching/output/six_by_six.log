@@ -1,0 +1,9 @@
+Replay: OK
+shapes 406; A orbits 10
+missing cases 45499; individual eliminated 15526; direct eliminated 0; individual survivors 29973
+canonical cases 3828; stabilizers 96,16,16,4,8,64,8,32,4,8
+arc eliminated 3820; edge deletions 531114; arc survivors 8
+final matching counts: 4/4/4/4; 13/13/13/13; 6/4/4/6; 4/4/4/4; 42/42/42/42; 4/4/10/10; 12/12/12/12; 689/689/689/689
+final DFS nodes: 37,261,57,37,6721,141,253,538799; total546306; zero survivor
+THEOREM:true
+Independent physical orbit coverage OK, exact counts in six_by_six_orbits.json.

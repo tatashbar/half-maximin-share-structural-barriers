@@ -1,0 +1,64 @@
+{
+ "title": "Structural Barriers and Bounded-Locality Guarantees for Half-Maximin Share: Counterexample Structure, Heterogeneous Locality and Exact Geometry",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "publication_date": "2026-12-28",
+ "version": "1.0",
+ "language": "eng",
+ "creators": [
+  {
+   "name": "Atashbar, Tohid",
+   "orcid": "0009-0006-9907-2777"
+  }
+ ],
+ "description": "<p>We study whether every agent can receive half of her maximin share of indivisible goods under normalized monotone subadditive valuations. The answer is yes for at most four agents and, by a formal proof of the AFTD project, for five; beyond five it is open. In a known equivalent form, each of n agents has n disjoint monotone self-dual local games, and each agent must receive a winning set. For n&gt;=5, in every failure two agents together have n+2 disjoint winning sets, in one of three patterns. In a failure with the fewest agents this surplus grows logarithmically; this bound says nothing below about 1.2 x 10^129 agents and exceeds the first result only from about 10^257. Allocations exist for any number of agents if all but two have only games with at most four relevant goods, or, given an AFTD theorem on three types of agents, if all but three do and one of them has a winning set of at most two goods. Given the five-agent theorem, computer-assisted proofs cover six to eight agents if all games have at most five relevant goods, and six agents if, for five of them, minimal winning sets have at most four goods. We restrict six-agent failures and prove existence, partly by computer, for grid and finite-field arrangements. The general question remains open. The results are not yet peer reviewed.</p><p>The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), and Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the statements, their proofs, the programs and the text were obtained with these systems. A separate check of the whole text, part by part, closed a gap in the proof of Theorem 4 (the case of maximum stocks that use three rows), added hypotheses that were missing in Section 5, and led to the written proofs of Theorem 9 and Theorem 10 in Appendix C and to further credits to earlier work. The programs in the folder code were run again for this version, and every run ended with the stated result. The enumeration for the second statement of Proposition 4 was run in two stages: mixed_666665_stage1.js and mixed_666665_stage2.js are the programs mixed_666665.js and mixed_666665_hitting.js with changed loop bounds, and together they cover all cases, as supplement/graph_matching.md explains. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The programs, their input data and their saved outputs are in the repository https://github.com/tatashbar/half-maximin-share-structural-barriers.</p><p>The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: text, certificates and saved outputs CC BY 4.0; programs MIT.</p>",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "keywords": [
+  "fair division",
+  "indivisible goods",
+  "maximin share",
+  "subadditive valuations",
+  "self-dual games",
+  "rainbow packing",
+  "inverse stability",
+  "computer-assisted proof"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/tatashbar/half-maximin-share-structural-barriers",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "arXiv:2502.05141",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2612.31277",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2612.35816",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2304.11089",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2506.21493",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-28-op-4106-5/",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ]
+}
