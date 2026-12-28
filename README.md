@@ -6,7 +6,7 @@ Counterexample Structure, Heterogeneous Locality and Exact Geometry
 
 Tohid Atashbar. Version 1.0, 28 December 2026. Not yet peer reviewed.
 
-DOI: (to come)
+DOI: https://doi.org/10.5281/zenodo.25707725 (all versions); https://doi.org/10.5281/zenodo.25707726 (Version 1.0)
 
 In plain words: indivisible goods are divided among agents. An agent's maximin share is the value she can secure for herself by cutting the goods into as many bundles as there are agents and taking the worst one. We ask whether everybody can always receive at least half of this value when valuations are subadditive, that is, when two bundles together are worth no more than the sum of their separate values. The general question is open for six or more agents. We translate it into a packing problem, show what a failure would have to look like, prove that no failure exists when all but two agents (in one case all but three) have simple local rules, and settle several specified arrangements of goods, some of them for arbitrarily many agents and some with the help of exact computation.
 
@@ -74,6 +74,6 @@ Text, certificates and saved outputs: CC BY 4.0. Programs: MIT. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *Structural Barriers and Bounded-Locality Guarantees for Half-Maximin Share: Counterexample Structure, Heterogeneous Locality and Exact Geometry.* Version 1.0, 28 December 2026. DOI: (to come). https://github.com/tatashbar/half-maximin-share-structural-barriers. See `CITATION.cff`.
+Atashbar, T. (2026). *Structural Barriers and Bounded-Locality Guarantees for Half-Maximin Share: Counterexample Structure, Heterogeneous Locality and Exact Geometry.* Version 1.0, 28 December 2026. https://doi.org/10.5281/zenodo.25707726. https://github.com/tatashbar/half-maximin-share-structural-barriers. See `CITATION.cff`.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
